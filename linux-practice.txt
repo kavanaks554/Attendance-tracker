@@ -1,1 +1,2 @@
 My first push from Linux terminal
+Adding some new content to my Linux practice file
